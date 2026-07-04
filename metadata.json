@@ -1,0 +1,6 @@
+{
+  "name": "Korat Pittayakom School Website",
+  "description": "A responsive single-page public relations website for Korat Pittayakom School, featuring a modern dark theme, real-time Firestore database integration, and Google Sign-In for administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
